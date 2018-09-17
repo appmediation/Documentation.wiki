@@ -1,5 +1,5 @@
 **Banner**
 
-* [**Basic Usage**](https://github.com/appmediation/Documentation/wiki)
-* [**Delegates**](https://github.com/appmediation/Documentation/wiki/Android-Integration)
-* [**Advanced Usage**](https://github.com/appmediation/Documentation/wiki/iOS-Integration)
+* [**Basic Usage**](https://github.com/appmediation/Documentation/wiki/iOS-Integration/Banner/Basic-Usage)
+* [**Delegates**](https://github.com/appmediation/Documentation/wiki/iOS-Integration/Banner/Delegates)
+* [**Advanced Usage**](https://github.com/appmediation/Documentation/wiki/iOS-Integration/Banner/Advanced-Usage)

@@ -1,7 +1,5 @@
-**iOS**
+**Interstitial**
 
-* [**Project Setup**](https://github.com/appmediation/Documentation/wiki)
-* [**SDK Setup**](https://github.com/appmediation/Documentation/wiki/Android-Integration)
-* [**Banner**](https://github.com/appmediation/Documentation/wiki/iOS-Integration)
-* [**Interstitial**](https://github.com/appmediation/Documentation/wiki/Unity-Integration)
-* [**Rewarded Video**](https://github.com/appmediation/Documentation/wiki/Unity-Integration)
+* [**Basic Usage**](https://github.com/appmediation/Documentation/wiki/iOS-Integration/Interstitial/Basic-Usagei)
+* [**Delegates**](https://github.com/appmediation/Documentation/wiki/iOS-Integration/Interstitial/Delegates)
+* [**Advanced Usage**](https://github.com/appmediation/Documentation/wiki/iOS-Integration/Interstitial/Advanced-Usage)
