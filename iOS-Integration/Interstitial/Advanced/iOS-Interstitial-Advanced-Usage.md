@@ -8,9 +8,9 @@ Load the ad by calling:
 You can check the ad availability by calling:
 
     if ([AMInterstitial isReady]) {
-        // ad is ready
+        // interstitial is ready
     } else {
-        // ad is NOT ready
+        // interstitial is NOT ready
     }
 
 ### 3. Display the interstitial
