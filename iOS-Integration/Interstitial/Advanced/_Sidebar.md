@@ -1,4 +1,4 @@
-**Interstitial**
+[**Interstitial**](https://github.com/appmediation/Documentation/wiki/iOS-Interstitial)
 
 * [**Basic Usage**](https://github.com/appmediation/Documentation/wiki/iOS-Interstitial-Basic-Usage)
 * [**Delegates**](https://github.com/appmediation/Documentation/wiki/iOS-Interstitial-Delegates)

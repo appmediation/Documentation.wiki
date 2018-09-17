@@ -1,4 +1,4 @@
-[**Rewarded Video**](https://github.com/appmediation/Documentation/wiki/iOS-Rewarded-Video)
+**Rewarded Video**
 
 * [**Basic Usage**](https://github.com/appmediation/Documentation/wiki/iOS-Rewarded-Video-Basic-Usage)
 * [**Delegates**](https://github.com/appmediation/Documentation/wiki/iOS-Rewarded-Video-Delegates)

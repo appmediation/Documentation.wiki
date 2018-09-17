@@ -1,4 +1,4 @@
-**Banner**
+[**Banner**](https://github.com/appmediation/Documentation/wiki/iOS-Banner)
 
 * [**Basic Usage**](https://github.com/appmediation/Documentation/wiki/iOS-Banner-Basic-Usage)
 * [**Delegates**](https://github.com/appmediation/Documentation/wiki/iOS-Banner-Delegates)
