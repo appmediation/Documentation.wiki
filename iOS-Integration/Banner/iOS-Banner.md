@@ -1,1 +1,1 @@
-iOS Banner 
+Banner ads are rectangular image or text ads that occupy a spot within an application's layout. They stay on the screen while users are interacting with the application, and refresh automatically after a certain period of time.
