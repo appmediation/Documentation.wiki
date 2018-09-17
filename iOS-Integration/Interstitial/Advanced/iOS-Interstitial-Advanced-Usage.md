@@ -1,1 +1,19 @@
-TBA
+If you are looking for a usage that gives you more control about the performance optimization, you can use methods below:
+### 1. Load the interstitial
+Load the ad by calling:
+
+    [AMInterstitial loadAd];
+
+### 2. Check if interstitial is loaded
+You can check the ad availability by calling:
+
+    if ([AMInterstitial isReady]) {
+        // ad is ready
+    } else {
+        // ad is NOT ready
+    }
+
+### 3. Display the interstitial
+You can display the interstitial by calling:
+
+    [AMInterstitial presentFromViewController:YOUR_VIEW_CONTROLLER];
