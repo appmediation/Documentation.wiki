@@ -1,1 +1,1 @@
-This part of the documentation is designed to get your application up and running with our banner ads as soon as possible without diving into many details.
+Basic usage is designed to get your application up and running with our banner ads as soon as possible without diving into many details.
