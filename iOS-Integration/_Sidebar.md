@@ -1,4 +1,4 @@
-**Wiki**
+**iOS**
 
 * [Home](https://github.com/appmediation/Documentation/wiki)
 * [And222roid Integration](https://github.com/appmediation/Documentation/wiki/Android-Integration)
