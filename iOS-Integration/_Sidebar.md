@@ -1,6 +1,7 @@
 **iOS**
 
-* [Home](https://github.com/appmediation/Documentation/wiki)
-* [And222roid Integration](https://github.com/appmediation/Documentation/wiki/Android-Integration)
-* [iO222S Integration](https://github.com/appmediation/Documentation/wiki/iOS-Integration)
-* [Un222ity Integration](https://github.com/appmediation/Documentation/wiki/Unity-Integration)
+* [**Project Setup**](https://github.com/appmediation/Documentation/wiki)
+* [**SDK Setup**](https://github.com/appmediation/Documentation/wiki/Android-Integration)
+* [**Banner**](https://github.com/appmediation/Documentation/wiki/iOS-Integration)
+* [**Interstitial**](https://github.com/appmediation/Documentation/wiki/Unity-Integration)
+* [**Rewarded Video**](https://github.com/appmediation/Documentation/wiki/Unity-Integration)
