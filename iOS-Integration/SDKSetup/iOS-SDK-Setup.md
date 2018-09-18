@@ -1,10 +1,10 @@
 ## Initialization
 
-In order receive any type of advertisement, you should initialize Appmediation SDK first. To initialize Appmediation SDK, call the method below:
+In order to receive any type of advertisement, you should initialize Appmediation SDK first. To initialize Appmediation SDK, call the method below:
 
     [AMSDK initWithAppKey:YOUR_APP_KEY];
 
-Calling initialization method as early as possible on your applications' session, will help receiving ads faster.
+Calling initialization method as early as possible on your applications' session will help to receive ads faster.
 
 ## Auto Loading
 
@@ -24,6 +24,8 @@ or if you want to combine multiple formats, you can use `|` operator:
 
 ## Integration Checker
 
+Appmediation SDK 2.0 includes a class for verifying the integration of adapters and ad network SDKs. 
+
 ## GDPR
 
 
@@ -32,9 +34,26 @@ or if you want to combine multiple formats, you can use `|` operator:
 
 If you want to test your integration with our test ads, set test mode by calling:
 
-    [AMSDK setTestMode:YES];
+    [AMSDK setTestMode:YES]; // Set before initialization
 
 > **N.B.:** You can also enable/disable test mode from your dashboard.
     
 ## Debugging
+
+Appmediation SDK provides 3 levels of logging:
+
+    - kAMSDKLogLevelError
+    - kAMSDKLogLevelInfo
+    - kAMSDKLogLevelDebug
+
+Error level logging is enabled by default. If you would like to change logging level, you can use the method provided below:
+
+    [AMSDK setLogLevel:kAMSDKLogLevelDebug];
+
 ## User Identifier
+
+You can set a user identifier by calling:
+
+    [AMSDK setUserIdentifier:@"player1234"];
+
+> **N.B.:** Currently this feature is only used by server to server rewarded video callbacks. You **MUST** set this value if you want to use server to server callbacks.
