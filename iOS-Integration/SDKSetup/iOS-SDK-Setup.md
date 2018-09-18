@@ -24,7 +24,7 @@ or if you want to combine multiple formats, you can use `|` operator:
 
 ## Integration Checker
 
-Appmediation SDK 2.0 includes a tool for verifying the integration of adapters and ad network SDKs. It checks the compatibility between adapters and SDK versions. In order to check your integration and get the report, please call:
+Appmediation SDK 2.0 includes a tool for verifying the integration of adapters and ad network SDKs. It checks the compatibility between adapters and SDK versions. In order to check your integration and get the report from debugger, please call:
 
     [AMIntegrationChecker validateIntegration];
 
