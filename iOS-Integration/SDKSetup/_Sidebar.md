@@ -1,7 +1,8 @@
 **iOS**
 
-* [**Project Setup**](https://github.com/appmediation/Documentation/wiki/iOS-Project-Setup)
-* [**SDK Setup**](https://github.com/appmediation/Documentation/wiki/iOS-SDK-Setup)
-* [**Banner**](https://github.com/appmediation/Documentation/wiki/iOS-Banner)
-* [**Interstitial**](https://github.com/appmediation/Documentation/wiki/iOS-Interstitial)
-* [**Rewarded Video**](https://github.com/appmediation/Documentation/wiki/iOS-Rewarded-Video)
+* [**Initialization**](https://github.com/appmediation/Documentation/wiki/iOS-SDK-Setup#initialization)
+* [**Auto Loading**](https://github.com/appmediation/Documentation/wiki/iOS-SDK-Setup#auto-loading)
+* [**GDPR**](https://github.com/appmediation/Documentation/wiki/iOS-SDK-Setup#gdpr)
+* [**Test Mode**](https://github.com/appmediation/Documentation/wiki/iOS-SDK-Setup#test-mode)
+* [**Debugging**](https://github.com/appmediation/Documentation/wiki/iOS-SDK-Setup#debugging)
+* [**User Identifier**](https://github.com/appmediation/Documentation/wiki/iOS-SDK-Setup#user-identifier)
