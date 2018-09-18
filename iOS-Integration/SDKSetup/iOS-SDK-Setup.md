@@ -22,16 +22,6 @@ or if you want to combine multiple formats, you can use `|` operator:
 
     [AMSDK autoLoad:AppmediationAdTypeRewarded | AppmediationAdTypeInterstitial];
 
-# Integration Checker
-
-Appmediation SDK 2.0 includes a tool for verifying the integration of adapters and ad network SDKs. It checks the compatibility between adapters and SDK versions. In order to check your integration and get the report from the debugger, please call:
-
-    [AMIntegrationChecker validateIntegration];
-
-This checker becomes very useful if you would like to update modular pieces of our product without updating all pieces.
-
-> **N.B.:** If you intentionally choose not to add some adapters, they will appear as ⛔️. If everything is correct you should see all ✅ for that network.
-
 # GDPR
 You need to obtain end-users' consent from EU/EEA zone users before using our advertising services. We have developed two options you can use:
 ### Automatic Consent Collection
@@ -45,6 +35,16 @@ If you want to disable this functionality and use the manual collection, please 
 If you have your own GDPR message and collect consent from your own view, please pass the collected consent value to the method below and you are all set!
 
     [AMSDK setUserConsent:YES];
+
+# Integration Checker
+
+Appmediation SDK 2.0 includes a tool for verifying the integration of adapters and ad network SDKs. It checks the compatibility between adapters and SDK versions. In order to check your integration and get the report from the debugger, please call:
+
+    [AMIntegrationChecker validateIntegration];
+
+This checker becomes very useful if you would like to update modular pieces of our product without updating all pieces.
+
+> **N.B.:** If you intentionally choose not to add some adapters, they will appear as ⛔️. If everything is correct you should see all ✅ for that network.
 
 # Test Mode
 
