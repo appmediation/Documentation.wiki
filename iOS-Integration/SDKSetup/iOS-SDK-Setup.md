@@ -1,4 +1,4 @@
-## Initialization
+# Initialization
 
 In order to receive any type of advertisement, you should initialize Appmediation SDK first. To initialize Appmediation SDK, call the method below:
 
@@ -6,7 +6,7 @@ In order to receive any type of advertisement, you should initialize Appmediatio
 
 Calling initialization method as early as possible on your applications' session will help to receive ads faster.
 
-## Auto Loading
+# Auto Loading
 
 Appmediation SDK currently supports banners, interstitials and rewarded videos for auto-loading. 
 
@@ -22,9 +22,9 @@ or if you want to combine multiple formats, you can use `|` operator:
 
     [AMSDK autoLoad:AppmediationAdTypeRewarded | AppmediationAdTypeInterstitial];
 
-## Integration Checker
+# Integration Checker
 
-Appmediation SDK 2.0 includes a tool for verifying the integration of adapters and ad network SDKs. It checks the compatibility between adapters and SDK versions. In order to check your integration and get the report from debugger, please call:
+Appmediation SDK 2.0 includes a tool for verifying the integration of adapters and ad network SDKs. It checks the compatibility between adapters and SDK versions. In order to check your integration and get the report from the debugger, please call:
 
     [AMIntegrationChecker validateIntegration];
 
@@ -32,11 +32,21 @@ This checker becomes very useful if you would like to update modular pieces of o
 
 > **N.B.:** If you intentionally choose not to add some adapters, they will appear as ⛔️. If everything is correct you should see all ✅ for that network.
 
-## GDPR
+# GDPR
+You need to obtain end-users' consent from EU/EEA zone users before using our advertising services. We have developed two options you can use:
+### Automatic Consent Collection
+Appmediation SDK comes with this function enabled by default. With this functionality, we check the user's location and if the user is in the EU/EEA zone, we show them the consent message. If the user is outside of the EU/EEA zone, we do not bother them with GDPR consent message at all!
 
+If you want to disable this functionality and use the manual collection, please disable it by:
 
+    [AMSDK autoGDPRConsent:NO];
 
-## Test Mode
+### Manual Consent Collection
+If you have your own GDPR message and collect consent from your own view, please pass the collected consent value to the method below and you are all set!
+
+    [AMSDK setUserConsent:YES];
+
+# Test Mode
 
 If you want to test your integration with our test ads, set test mode by calling:
 
@@ -44,7 +54,7 @@ If you want to test your integration with our test ads, set test mode by calling
 
 > **N.B.:** You can also enable/disable test mode from your dashboard.
     
-## Debugging
+# Debugging
 
 Appmediation SDK provides 3 levels of logging:
 
@@ -56,7 +66,7 @@ Error level logging is enabled by default. If you would like to change logging l
 
     [AMSDK setLogLevel:kAMSDKLogLevelDebug];
 
-## User Identifier
+# User Identifier
 
 You can set a user identifier by calling:
 
