@@ -1,1 +1,0 @@
-![appmediation](https://appmediation.com/wp-content/uploads/2017/10/AM_Logo.svg)
