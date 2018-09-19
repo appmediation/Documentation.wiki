@@ -1,4 +1,4 @@
-* [**iOS**](https://github.com/appmediation/Documentation/wiki/iOS-Integration)
+[**iOS**](https://github.com/appmediation/Documentation/wiki/iOS-Integration)
 
 * [**Project Setup**](https://github.com/appmediation/Documentation/wiki/iOS-Project-Setup)
 * [**SDK Setup**](https://github.com/appmediation/Documentation/wiki/iOS-SDK-Setup)
