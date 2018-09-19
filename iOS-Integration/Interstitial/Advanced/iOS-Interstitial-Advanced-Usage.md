@@ -1,4 +1,7 @@
 If you are looking for a usage that gives you more control about the performance optimization, you can use methods below:
+
+> **N.B:** If you want to use advanced usage, do NOT enable auto-loading for that format.
+
 ### 1. Load the interstitial
 Load the ad by calling:
 
