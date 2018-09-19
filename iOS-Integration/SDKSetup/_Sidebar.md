@@ -9,4 +9,5 @@
 * [**User Identifier**](https://github.com/appmediation/Documentation/wiki/iOS-SDK-Setup#user-identifier)
 
 [**Back to iOS**](https://github.com/appmediation/Documentation/wiki/iOS-Integration)
+
 [**Back to Home**](https://github.com/appmediation/Documentation/wiki)
