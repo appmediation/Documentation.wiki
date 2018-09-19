@@ -1,4 +1,4 @@
-**iOS**
+[**iOS**](https://github.com/appmediation/Documentation/wiki/iOS-Integration)
 
 * [**Initialization**](https://github.com/appmediation/Documentation/wiki/iOS-SDK-Setup#initialization)
 * [**Auto Loading**](https://github.com/appmediation/Documentation/wiki/iOS-SDK-Setup#auto-loading)
