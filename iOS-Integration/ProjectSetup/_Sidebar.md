@@ -7,4 +7,5 @@
 * [**Rewarded Video**](https://github.com/appmediation/Documentation/wiki/iOS-Rewarded-Video)
 
 [**Back to iOS**](https://github.com/appmediation/Documentation/wiki/iOS-Integration)
+
 [**Back to Home**](https://github.com/appmediation/Documentation/wiki)
