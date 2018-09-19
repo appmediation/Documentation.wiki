@@ -7,3 +7,5 @@
 * [**Test Mode**](https://github.com/appmediation/Documentation/wiki/iOS-SDK-Setup#test-mode)
 * [**Debugging**](https://github.com/appmediation/Documentation/wiki/iOS-SDK-Setup#debugging)
 * [**User Identifier**](https://github.com/appmediation/Documentation/wiki/iOS-SDK-Setup#user-identifier)
+
+[**Back to Home**](https://github.com/appmediation/Documentation/wiki)
