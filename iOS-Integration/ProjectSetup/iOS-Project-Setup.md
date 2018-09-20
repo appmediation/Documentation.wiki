@@ -16,9 +16,9 @@ and run `pod install` from the terminal and that's it!
 
 Manual Download will be available soon!
 
-## 2. Prepare your app
+## 2. Prepare Your Application
 
-### Add Linker Flags
+### Add Linker Flag
 
 Add the `-ObjC` linker flag to your project by going to **Target > Build Settings > Other Linker Flags**
 
