@@ -4,6 +4,8 @@ In order to receive any type of advertisement, you should initialize Appmediatio
 
     [AMSDK initWithAppKey:YOUR_APP_KEY];
 
+ > **N.B.:** Get your app key from [**here.**](https://myappmediation.com/publisher/myapps)
+
 Calling initialization method as early as possible on your applications' session will help to receive ads faster.
 
 # Auto Loading
