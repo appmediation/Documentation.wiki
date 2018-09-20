@@ -1,1 +1,17 @@
-TBA
+### Partner SDK Versions
+
+| Ad Network Name | Version | Supported AMSDK Version |
+| - | - | - |
+| AdColony | 3.3.4.0 | ≥ 2.0.0 |
+| AdMob | 7.33.1 | ≥ 2.0.0 |
+| AppLovin | 5.0.1 | ≥ 2.0.0 |
+| Baidu | 1.0.9 | ≥ 2.0.0 |
+| Chartboost | 7.2.0 | ≥ 2.0.0 |
+| Facebook | 4.28.1 | ≥ 2.0.0 |
+| InMobi | 7.1.1 | ≥ 2.0.0 |
+| Unity Ads | 2.2.1 | ≥ 2.0.0 |
+| Tapjoy | 11.12.2 | ≥ 2.0.0 |
+| Vungle | 6.2.0 | ≥ 2.0.0 |
+| Mobvista | 3.8.0 | ≥ 2.0.0 |
+| MyTarget | 4.7.11 | ≥ 2.0.0 |
+| StartApp | 3.7.1 | ≥ 2.0.0 |
