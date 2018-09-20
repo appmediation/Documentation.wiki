@@ -1,13 +1,13 @@
 ![appmediation](https://appmediation.com/wp-content/uploads/2017/10/AM_Logo.svg)
 
-* [**Project Setup**]
+* **Project Setup**
     * [**Add the SDK**](https://github.com/appmediation/Documentation/wiki/iOS-Project-Setup)
         * [**CocoaPods(Preferred)**](https://github.com/appmediation/Documentation/wiki/iOS-Project-Setup#cocoapods-preferred)
-    * [**Manual Download**](https://github.com/appmediation/Documentation/wiki/iOS-Project-Setup#manual-download)
-        * [**Prepare Your Application**](https://github.com/appmediation/Documentation/wiki/iOS-Project-Setup#2-prepare-your-app)
-    * [**Add Linker Flag**](https://github.com/appmediation/Documentation/wiki/iOS-Project-Setup#add-linker-flag)
-    * [**App Transport Security**](https://github.com/appmediation/Documentation/wiki/iOS-Project-Setup#app-transport-security)
-* [**SDK Setup**]
+        * [**Manual Download**](https://github.com/appmediation/Documentation/wiki/iOS-Project-Setup#manual-download)
+    * [**Prepare Your Application**](https://github.com/appmediation/Documentation/wiki/iOS-Project-Setup#2-prepare-your-app)
+        * [**Add Linker Flag**](https://github.com/appmediation/Documentation/wiki/iOS-Project-Setup#add-linker-flag)
+        * [**App Transport Security**](https://github.com/appmediation/Documentation/wiki/iOS-Project-Setup#app-transport-security)
+* **SDK Setup**
     * [**Initialization**](https://github.com/appmediation/Documentation/wiki/iOS-SDK-Setup#initialization)
     * [**Auto Loading**](https://github.com/appmediation/Documentation/wiki/iOS-SDK-Setup#auto-loading)
     * [**GDPR**](https://github.com/appmediation/Documentation/wiki/iOS-SDK-Setup#gdpr)
