@@ -16,18 +16,18 @@
     * [**Debugging**](https://github.com/appmediation/Documentation/wiki/iOS-SDK-Setup#debugging)
     * [**User Identifier**](https://github.com/appmediation/Documentation/wiki/iOS-SDK-Setup#user-identifier)
     
-* [**Interstitial**](https://github.com/appmediation/Documentation/wiki/iOS-Interstitial)
+* **Interstitial**
     * [**Basic Usage**](https://github.com/appmediation/Documentation/wiki/iOS-Interstitial-Basic-Usage)
     * [**Delegates**](https://github.com/appmediation/Documentation/wiki/iOS-Interstitial-Delegates)
     * [**Advanced Usage**](https://github.com/appmediation/Documentation/wiki/iOS-Interstitial-Advanced-Usage)
     
-* [**Rewarded Video**](https://github.com/appmediation/Documentation/wiki/iOS-Rewarded-Video)
+* **Rewarded Video**
     * [**Basic Usage**](https://github.com/appmediation/Documentation/wiki/iOS-Rewarded-Video-Basic-Usage)
     * [**Delegates**](https://github.com/appmediation/Documentation/wiki/iOS-Rewarded-Video-Delegates)
     * [**Advanced Usage**](https://github.com/appmediation/Documentation/wiki/iOS-Rewarded-Video-Advanced-Usage)
     * [**Rewarding User**](https://github.com/appmediation/Documentation/wiki/iOS-Rewarded-Video-Rewarding-User)
 
-* [**Banner**](https://github.com/appmediation/Documentation/wiki/iOS-Banner)
+* **Banner**
     * [**Basic Usage**](https://github.com/appmediation/Documentation/wiki/iOS-Banner-Basic-Usage)
     * [**Delegates**](https://github.com/appmediation/Documentation/wiki/iOS-Banner-Delegates)
     * [**Advanced Usage**](https://github.com/appmediation/Documentation/wiki/iOS-Banner-Advanced-Usage)
