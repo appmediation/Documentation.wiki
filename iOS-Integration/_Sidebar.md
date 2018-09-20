@@ -2,11 +2,7 @@
 
 * **Project Setup**
     * [**Add the SDK**](https://github.com/appmediation/Documentation/wiki/iOS-Project-Setup)
-        * [**CocoaPods(Preferred)**](https://github.com/appmediation/Documentation/wiki/iOS-Project-Setup#cocoapods-preferred)
-        * [**Manual Download**](https://github.com/appmediation/Documentation/wiki/iOS-Project-Setup#manual-download)
     * [**Prepare Your Application**](https://github.com/appmediation/Documentation/wiki/iOS-Project-Setup#2-prepare-your-app)
-        * [**Add Linker Flag**](https://github.com/appmediation/Documentation/wiki/iOS-Project-Setup#add-linker-flag)
-        * [**App Transport Security**](https://github.com/appmediation/Documentation/wiki/iOS-Project-Setup#app-transport-security)
 * **SDK Setup**
     * [**Initialization**](https://github.com/appmediation/Documentation/wiki/iOS-SDK-Setup#initialization)
     * [**Auto Loading**](https://github.com/appmediation/Documentation/wiki/iOS-SDK-Setup#auto-loading)
