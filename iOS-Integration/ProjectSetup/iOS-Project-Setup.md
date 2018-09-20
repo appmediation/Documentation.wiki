@@ -10,6 +10,8 @@ To integrate our SDK with CocoaPods, enter the following line in your `podfile`:
 
     pod 'Appmediation'
 
+and run `pod install` from the terminal and that's it!
+
 ### Manual Download
 
 Manual Download will be available soon!
