@@ -1,8 +1,8 @@
 ![appmediation](https://appmediation.com/wp-content/uploads/2017/10/AM_Logo.svg)
 
 * [**Add the SDK**](https://github.com/appmediation/Documentation/wiki/iOS-Project-Setup)
-    *[**CocoaPods(Preferred)**](https://github.com/appmediation/Documentation/wiki/iOS-Project-Setup#cocoapods-preferred)
-    *[**Manual Download**](https://github.com/appmediation/Documentation/wiki/iOS-Project-Setup#manual-download)
+    * [**CocoaPods(Preferred)**](https://github.com/appmediation/Documentation/wiki/iOS-Project-Setup#cocoapods-preferred)
+    * [**Manual Download**](https://github.com/appmediation/Documentation/wiki/iOS-Project-Setup#manual-download)
 * [**Prepare Your Application**](https://github.com/appmediation/Documentation/wiki/iOS-Project-Setup#2-prepare-your-app)
 
 [**Back to iOS**](https://github.com/appmediation/Documentation/wiki/iOS-Integration)
