@@ -1,4 +1,4 @@
-![appmediation](https://appmediation.com/wp-content/uploads/2017/10/AM_Logo.svg)
+![appmediation](https://storage.googleapis.com/appmediation-sdk/Documentation/appmediation.svg)
 
 * [**Home**](https://github.com/appmediation/Documentation/wiki)
 * [**Android Integration**](https://github.com/appmediation/Documentation/wiki/Android-Integration)

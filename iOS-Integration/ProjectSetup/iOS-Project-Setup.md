@@ -20,7 +20,7 @@ Manual Download will be available soon!
 
 ### Add Linker Flag
 
-Add the `-ObjC` linker flag to your project by going to **Target > Build Settings > Other Linker Flags**
+Add the `-ObjC` linker flag to your project by going to **Target > Build Settings > Linking > Other Linker Flags**
 
 ### App Transport Security
 
