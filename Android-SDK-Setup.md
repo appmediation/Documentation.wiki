@@ -63,7 +63,7 @@ TBA
 
 If you want to test your integration with our test ads, set test mode by calling:
 
-    [AMSDK setTestMode:YES]; // Set before initialization
+    AMSDK.setTestMode(true); // Set before initialization
 
 > **N.B.:** You can also enable/disable test mode from your dashboard.
     
@@ -73,8 +73,4 @@ TBA
 
 # User Identifier
 
-You can set a user identifier by calling:
-
-    [AMSDK setUserIdentifier:@"player1234"];
-
-> **N.B.:** Currently this feature is only used by the server to server rewarded video callbacks. You **MUST** set this value if you want to use the server to server callbacks.
+TBA
