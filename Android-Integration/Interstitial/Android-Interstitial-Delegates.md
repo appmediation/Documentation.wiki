@@ -1,7 +1,7 @@
 If you want to get feedback on the status of the interstitial ads, you can set up listener before requesting the ad.
 ### 1. Set listeners
 
-    AMInterstitial.setListener(new AMListener() {
+    AMInterstitial.setListener(new AMInterstitialListener() {
         @Override
         public void onLoaded() {
             Log.d("Interstitial ad", "onLoaded");
