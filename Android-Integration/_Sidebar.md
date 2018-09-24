@@ -1,5 +1,9 @@
 ![appmediation](https://storage.googleapis.com/appmediation-sdk/Documentation/appmediation.svg)
 
+<p align="center">
+<img src="https://storage.googleapis.com/appmediation-sdk/Documentation/android.png" width="50">
+</p>
+
 * **Project Setup**
     * [**Add the SDK**](https://github.com/appmediation/Documentation/wiki/Android-Project-Setup)
     * [**Enable Multidex**](https://github.com/appmediation/Documentation/wiki/Android-Project-Setup#2-enable-multidex)
