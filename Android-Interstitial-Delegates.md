@@ -1,6 +1,5 @@
 If you want to get feedback on the status of the interstitial ads, you can set up listener before requesting the ad.
 ### 1. Set listeners
-In order to get status updates, you should set your class as a delegate of AMInterstitial.
 
     AMInterstitial.setListener(new AMListener() {
         @Override
