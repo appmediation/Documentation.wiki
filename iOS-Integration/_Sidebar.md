@@ -1,5 +1,5 @@
 ![appmediation](https://storage.googleapis.com/appmediation-sdk/Documentation/appmediation.svg)
-![iOS](https://storage.googleapis.com/appmediation-sdk/Documentation/ios.png)
+<img src="https://storage.googleapis.com/appmediation-sdk/Documentation/ios.png" width="50">
 
 * **Project Setup**
     * [**Add the SDK**](https://github.com/appmediation/Documentation/wiki/iOS-Project-Setup)
