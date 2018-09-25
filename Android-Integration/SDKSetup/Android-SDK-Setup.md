@@ -1,6 +1,8 @@
 # Initialization
 
-TBA
+In order to receive any type of advertisement, you should initialize Appmediation SDK first. To initialize Appmediation SDK, call the method below:
+
+    AMSDK.init(this, "YOUR_APP_KEY");
 
 # Auto Loading
 
@@ -73,4 +75,8 @@ TBA
 
 # User Identifier
 
-TBA
+You can set a user identifier by calling:
+
+    AMSDK.setUserIdentifier("player1234");
+
+ > **N.B:** Currently this feature is only used by server to server rewarded video callbacks. You **MUST** set this value if you want to use server to server callbacks.
