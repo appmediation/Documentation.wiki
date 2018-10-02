@@ -6,6 +6,8 @@
 * **Project Setup**
     * [**Add the SDK**](https://github.com/appmediation/Documentation/wiki/iOS-Project-Setup)
     * [**Prepare Your Application**](https://github.com/appmediation/Documentation/wiki/iOS-Project-Setup#2-prepare-your-app)
+    * [**Advanced Setup**](https://github.com/appmediation/Documentation/wiki/Advanced-Setup)
+    
 * **SDK Setup**
     * [**Initialization**](https://github.com/appmediation/Documentation/wiki/iOS-SDK-Setup#initialization)
     * [**Auto Loading**](https://github.com/appmediation/Documentation/wiki/iOS-SDK-Setup#auto-loading)
