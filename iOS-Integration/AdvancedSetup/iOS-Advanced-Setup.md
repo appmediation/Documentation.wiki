@@ -5,3 +5,6 @@ If you are interested in customizing your ad experience by only including the ad
 Will be available soon!
 
 ### 2) Manual
+After downloading the SDK, simply delete the partner `.embeddedframework`s you want to exclude and add the remaining to your project.
+
+> **N.B:** Do not delete `Appmediation.embeddedframework` since it is the core of our mediation SDK.
