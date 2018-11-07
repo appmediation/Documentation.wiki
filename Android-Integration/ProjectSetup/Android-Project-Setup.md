@@ -54,4 +54,4 @@ Most of manifest settings will be added automatically by Gradle [manifest merger
      
      </application>  
     </manifest>
-**P.S:** To get your Baidu licence key please contact your Appmediation manager or write to [support@appmediation.com](mailto:support@appmediation.com)
+**P.S:** To get your Baidu license key please contact your Appmediation manager or write to [support@appmediation.com](mailto:support@appmediation.com)
