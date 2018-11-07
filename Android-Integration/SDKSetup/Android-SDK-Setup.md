@@ -1,12 +1,25 @@
+
 # Initialization
 
-In order to receive any type of advertisement, you should initialize Appmediation SDK first. To initialize Appmediation SDK, call the method below:
+In order to receive any type of advertisement, you should initialize Appmediation SDK first. To initialize Appmediation SDK, call `AMSDK.init` method that takes as first parameter the `Activty` and second parameter is the key that you can find in your Appmediation dashboard after you register your app:
 
-    AMSDK.init(this, "YOUR_APP_KEY");
+    AMSDK.init(activity, "YOUR_APP_KEY");
 
 # Auto Loading
 
-TBA
+Appmediation SDK currently supports banners, interstitials and rewarded videos for auto-loading:
+
+    AdType.BANNER
+    AdType.INTERSTITIAL
+    AdType.REWARDED_VIDEO
+
+If you want Appmediation SDK to handle ad requests and loadings for you, you can do it by calling method below and passing only the ad formats that you want to have auto loading enabled:
+
+    AMSDK.setAutoLoad(AdType.BANNER, AdType.INTERSTITIAL, AdType.REWARDED_VIDEO);
+
+or if you want to have only two or a single ad format to support auto loading you can do taht as well:
+
+    AMSDK.setAutoLoad(AdType.BANNER);
 
 # GDPR
 
@@ -40,9 +53,9 @@ Each time when you are required to collect end-user data consent, you can call c
         });
     }
  
-> **N.B:** You can also use this method without setting any listeners; `AMSDK.showGdprNotice(activity, null)`
+> **N.B:** You can also use this method without setting any listeners (**example:** `AMSDK.showGdprNotice(activity, null)`)
 
-> **N.B:** You don't have to use `AMSDK.setGdprConsent()` in onOptionSelected, it will be called automatically.
+> **N.B:** You don't have to manually set GDPR value for Appmediation when using `AMSDK.showGDPRNotice` method, it will be set automatically.
 
 #### Consent Function
 
@@ -59,7 +72,9 @@ Possible values for userConsent are as listed below;
 
 # Integration Checker
 
-TBA
+Appmediation SDK 2.0 includes a tool for verifying the integration of adapters and ad network SDKs. It checks the compatibility between adapters, SDK versions and manifest settings. In order to check your integration and get the report from the debugger, please call method below and pass as a parametr `Activity` instance:
+
+    AMIntegrationChecker.validateIntegration(activity);
 
 # Test Mode
 
