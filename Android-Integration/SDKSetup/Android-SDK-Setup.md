@@ -1,7 +1,7 @@
 
 # Initialization
 
-In order to receive any type of advertisement, you should initialize Appmediation SDK first. To initialize Appmediation SDK, call `AMSDK.init` method that takes as first parameter the `Activty` and second parameter is the key that you can find in your Appmediation dashboard after you register your app:
+In order to receive any type of advertisement, you should initialize Appmediation SDK first. To initialize Appmediation SDK, call `AMSDK.init` method that takes as a first parameter an `Activty` instance and the second parameter is the key that you can find in your Appmediation dashboard after you register your app:
 
     AMSDK.init(activity, "YOUR_APP_KEY");
 
