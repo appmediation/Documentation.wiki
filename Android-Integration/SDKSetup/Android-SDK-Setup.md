@@ -13,11 +13,11 @@ Appmediation SDK currently supports banners, interstitials and rewarded videos f
     AdType.INTERSTITIAL
     AdType.REWARDED_VIDEO
 
-If you want Appmediation SDK to handle ad requests and loadings for you, you can do it by calling method below and passing only the ad formats that you want to have auto loading enabled:
+If you want Appmediation SDK to handle ad requests and loadings for you, you can do it by calling method below and passing only the ad formats that you want to have autoloading enabled:
 
     AMSDK.setAutoLoad(AdType.BANNER, AdType.INTERSTITIAL, AdType.REWARDED_VIDEO);
 
-or if you want to have only two or a single ad format to support auto loading you can do taht as well:
+or if you want to have only two or a single ad format to support autoloading you can do that as well:
 
     AMSDK.setAutoLoad(AdType.BANNER);
 
@@ -37,7 +37,7 @@ If you want to disable this functionality and use the manual collection, please 
 
 #### Consent Window
 
-Each time when you are required to collect end-user data consent, you can call consent window. You can display Appmediation consent window any time you would like. You can also check if the Appmediation SDK has a response saved from the user by wasConsentSet(). You can find an example snippet below:
+Each time when you are required to collect end-user data consent, you can call the consent window. You can display Appmediation consent window any time you would like. You can also check if the Appmediation SDK has a response saved from the user by wasConsentSet(). You can find an example snippet below:
 
     if (!AMSDK.wasConsentSet(activity)) {
         AMSDK.showGDPRNotice(activity, new GdprDialogListener() {
@@ -63,7 +63,7 @@ If you have your own GDPR message and collect consent from your own view, please
 
     AMSDK.setGdprConsent(activity, userConsent);
 
-Possible values for userConsent are as listed below;
+Possible values for `userConsent` are listed below;
 
     - AMSDK.GdprConsent.AGREE
     - AMSDK.GdprConsent.DISAGREE
@@ -72,7 +72,7 @@ Possible values for userConsent are as listed below;
 
 # Integration Checker
 
-Appmediation SDK 2.0 includes a tool for verifying the integration of adapters and ad network SDKs. It checks the compatibility between adapters, SDK versions and manifest settings. In order to check your integration and get the report from the debugger, please call method below and pass as a parametr `Activity` instance:
+Appmediation SDK 2.0 includes a tool for verifying the integration of adapters and ad network SDKs. It checks the compatibility between adapters, SDK versions and manifest settings. In order to check your integration and get the report from the debugger, please call method below and pass as a parameter `Activity` instance:
 
     AMIntegrationChecker.validateIntegration(activity);
 
@@ -83,10 +83,6 @@ If you want to test your integration with our test ads, set test mode by calling
     AMSDK.setTestMode(true); // Set before initialization
 
 > **N.B.:** You can also enable/disable test mode from your dashboard.
-    
-# Debugging
-
-TBA
 
 # User Identifier
 
@@ -94,4 +90,4 @@ You can set a user identifier by calling:
 
     AMSDK.setUserIdentifier("player1234");
 
- > **N.B:** Currently this feature is only used by server to server rewarded video callbacks. You **MUST** set this value if you want to use server to server callbacks.
+ > **N.B:** Currently this feature is only used by a server to server rewarded video callbacks. You **MUST** set this value if you want to use the server to server callbacks.
