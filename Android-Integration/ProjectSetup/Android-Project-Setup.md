@@ -2,7 +2,7 @@
 ## 1. Add the Appmediation SDK to your project
 At the moment Appmediation only supports manual integration, so sadly there is no Gradle one-liner.
 
- 1. You can download our SDK with all required libraries [here.](Link%20is%20coming%20soon)
+ 1. You can download our SDK with all required libraries [here.](https://storage.googleapis.com/appmediation-sdk/Android/appmediation-android-2.zip)
  2. Unzip the archive to your app library folder (**example:** *my_project\app\libs*)
  3. Add all unzipped libraries in your app Gradle file (**how to do that:** [read more](https://appmediation.com/how-to-add-local-libraries-to-gradle/))
 
