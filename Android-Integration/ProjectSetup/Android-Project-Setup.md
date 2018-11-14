@@ -53,4 +53,15 @@ Most of manifest settings will be added automatically by Gradle [manifest merger
      
      </application>  
     </manifest>
-**P.S:** To get your Baidu license key please contact your Appmediation manager or write to [support@appmediation.com](mailto:support@appmediation.com)
+**P.S:** To get your Baidu license key please contact your Appmediation manager or write to [support@appmediation.com](mailto:support@appmediation.com)  
+**P.S:** If you are using AdMob version 17.0.0 or higher then you are required to specify a <meta-data> tag with key com.google.android.gms.ads.APPLICATION_ID in your AndroidManifest.xml. Example:
+
+    <manifest>
+        <application>
+    
+            <meta-data
+                android:name="com.google.android.gms.ads.APPLICATION_ID"
+                android:value="ADMOB_APP_ID"/>
+    
+        </application>
+    </manifest>
