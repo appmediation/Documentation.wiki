@@ -4,8 +4,6 @@ Appmediation supports both CocoaPods and manual download to integrate iOS SDK.
 
 If you are interested in advanced configurations, please refer to [Advanced Setup.](https://github.com/appmediation/Documentation/wiki/iOS-Advanced-Setup)
 
-<a href="http://google.com/" target="_blank">test</a>
-
 ### CocoaPods (Preferred)
 
 Will be available soon!
