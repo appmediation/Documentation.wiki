@@ -35,4 +35,5 @@
     * [**Advanced Usage**](https://github.com/appmediation/Documentation/wiki/Android-Banner-Advanced-Usage)
 
 [**Refer here for v1 Documentation**](https://appmediation.com/android-sdk-documentation/)
+
 [**Back to Home**](https://github.com/appmediation/Documentation/wiki)
