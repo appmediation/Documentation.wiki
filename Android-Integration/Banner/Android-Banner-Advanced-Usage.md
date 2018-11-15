@@ -10,7 +10,7 @@ You can add any view container to your layout(view container should extend `View
 
 ### 2. Auto-refresh
 
-    By default, banners are refreshing every 20 seconds. But if you would like to disable auto-refresh, you can turn it off by using [auto-load](https://github.com/appmediation/Documentation/wiki/Android-SDK-Setup#auto-loading) feature.
+By default, banners are refreshing every 20 seconds. But if you would like to disable auto-refresh, you can turn it off by using [auto-load](https://github.com/appmediation/Documentation/wiki/Android-SDK-Setup#auto-loading) feature.
 
 ### 3. Banner height
 
