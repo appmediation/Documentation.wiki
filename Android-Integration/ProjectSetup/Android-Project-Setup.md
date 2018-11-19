@@ -11,7 +11,7 @@
 Our Single SDK is composite of all top demand partner SDK’s and as a result, contains a lot of different libraries which requires multidex feature. You can learn more about multidex and how to enable it [here.](https://developer.android.com/studio/build/multidex)
 
 ## 3. Setup Manifest
-Most of manifest settings will be added automatically by the Gradle [manifest merger](https://developer.android.com/studio/build/manifest-merge) and following manifest elements need to add manually. Add elements that are between '<!-- Appmediation -->' comments.
+Most of manifest settings will be added automatically by the Gradle [manifest merger](https://developer.android.com/studio/build/manifest-merge) and following manifest elements need to add manually. Add elements that are between '\<!-- Appmediation --\>' comments.
 
     <?xml version="1.0" encoding="utf-8"?>  
     <manifest xmlns:android="http://schemas.android.com/apk/res/android"  
