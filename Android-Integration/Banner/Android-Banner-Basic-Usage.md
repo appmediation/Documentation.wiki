@@ -5,3 +5,7 @@ Basic usage is designed to get your application up and running with our banners 
 ### 1. Show banner
 
     AMBanner.show(activity, Gravity.BOTTOM); //or you could use Gravity.TOP
+
+### 1. Hide banner
+
+    AMBanner.hide(activity); //pass the activity in which banner is displayed
