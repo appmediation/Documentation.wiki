@@ -1,23 +1,25 @@
 
 # Initialization
 
-In order to receive any type of advertisement, you should initialize Appmediation SDK first. To initialize Appmediation SDK, call `AMSDK.init` method that takes as a first parameter an `Activty` instance and the second parameter is the key that you can find in your Appmediation dashboard after you register your app:
+In order to receive any type of advertisement, you should initialize Appmediation SDK first. To initialize Appmediation SDK, call AMSDK.init method as mentioned below and it takes the first parameter an Activityinstance and the second parameter is the key that you can find in your Appmediation dashboard after you register your app:
 
     AMSDK.init(activity, "YOUR_APP_KEY");
 
+ > **N.B.:** Get your app key from [**here.**](https://myappmediation.com/publisher/myapps)
+
 # Auto Loading
 
-Appmediation SDK currently supports banners, interstitials and rewarded videos for auto-loading:
+Appmediation SDK supports banners, interstitials and rewarded videos for auto-loading:
 
     AdType.BANNER
     AdType.INTERSTITIAL
     AdType.REWARDED_VIDEO
 
-If you want Appmediation SDK to handle ad requests and loadings for you, you can do it by calling method below and passing only the ad formats that you want to have autoloading enabled:
+If you want Appmediation SDK to handle ad requests and loadings for you, you need to set ad types to auto load. You can do it by calling method below:
 
     AMSDK.setAutoLoad(AdType.BANNER, AdType.INTERSTITIAL, AdType.REWARDED_VIDEO);
 
-or if you want to have only two or a single ad format to support autoloading you can do that as well:
+or if you want to autoload single or two formats, you can do like this:
 
     AMSDK.setAutoLoad(AdType.BANNER);
 
