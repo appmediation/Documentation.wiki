@@ -32,7 +32,8 @@ Most of manifest settings will be added automatically by the Gradle [manifest me
       
      <!-- Appmediation -->  
      <!-- Mobvista -->
-     <receiver android:name="com.mintegral.msdk.click.AppReceiver" >
+     <receiver android:name="com.mintegral.msdk.click.AppReceiver"
+        android:enabled="@bool/isLessThenApi28" >
         <intent-filter>
            <action android:name="android.intent.action.PACKAGE_ADDED" />
            <data android:scheme="package" />
@@ -50,6 +51,12 @@ Most of manifest settings will be added automatically by the Gradle [manifest me
      <meta-data
         android:name="app_license"
         android:value="your_baidu_license" />
+
+     <provider
+        android:name="com.duapps.ad.stats.DuAdCacheProvider"
+        android:authorities="${applicationId}.DuAdCacheProvider"
+        android:exported="false"
+        android:enabled="@bool/isLessThenApi28" />
      <!-- Appmediation -->  
      
      </application>  
