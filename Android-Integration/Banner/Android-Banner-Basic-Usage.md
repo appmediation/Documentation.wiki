@@ -4,7 +4,7 @@ Basic usage is designed to get your application up and running with our banners 
 
 ### 1. Show banner
 
-    AMBanner.show(activity, Gravity.BOTTOM); //or you could use Gravity.TOP
+    AMBanner.load(activity, Gravity.BOTTOM); //or you could use Gravity.TOP
 
 ### 2. Hide banner
 
