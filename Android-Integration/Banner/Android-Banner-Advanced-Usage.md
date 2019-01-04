@@ -23,6 +23,6 @@ By default, banners are refreshing every 20 seconds. But if you would like to di
 
 Appmediation banners support three banner sizes:
 
-AMBannerSize.STANDARD - 320x50dp
-AMBannerSize.LARGE - 728x90dp
-AMBannerSize.FULL_WIDTH - height is 50dp for phones and 90dp for tablets, width is as big as it can be 
+`AMBannerSize.STANDARD` - 320x50dp 
+`AMBannerSize.LARGE` - 728x90dp 
+`AMBannerSize.FULL_WIDTH` - height is 50dp for phones and 90dp for tablets, width is as big as it can be 
