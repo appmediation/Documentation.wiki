@@ -2,9 +2,9 @@
 > Please refer to **BannerSampleScript.cs** in our Unity plugin for complete implementation.
 
 ## 1 . Set the delegates
-After creating banner instance, add the delegates with the code below:
+After creating AMBanner instance, add the delegates with the code below:
 
-    // Assuming your banner instance is named "banner"
+    // Assuming your AMBanner instance is named "banner"
     banner.OnAdDidLoad += this.HandleOnAdDidLoad;
     banner.OnAdDidFailToLoad += this.HandleOnAdDidFailToLoad;
     banner.OnAdDidShow += this.HandleOnAdDidShow;
