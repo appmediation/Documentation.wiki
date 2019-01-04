@@ -25,12 +25,12 @@
 * **Rewarded Video**
     * [**Usage**](https://github.com/appmediation/Documentation/wiki/Unity-Rewarded-Video-Usage)
     * [**Delegates**](https://github.com/appmediation/Documentation/wiki/Unity-Rewarded-Video-Delegates)
-    * [**Rewarding User**](https://github.com/appmediation/Documentation/wiki/iOS-Rewarded-Video-Rewarding-User)
+    * [**Rewarding User**](https://github.com/appmediation/Documentation/wiki/Unity-Rewarded-Video-Rewarding-User)
 
 * **Banner**
-    * [**Usage**](https://github.com/appmediation/Documentation/wiki/iOS-Banner-Basic-Usage)
-    * [**Delegates**](https://github.com/appmediation/Documentation/wiki/iOS-Banner-Delegates)
+    * [**Usage**](https://github.com/appmediation/Documentation/wiki/Unity-Banner-Usage)
+    * [**Delegates**](https://github.com/appmediation/Documentation/wiki/Unity-Banner-Delegates)
 
-[**Refer here for v1 Documentation**](https://appmediation.com/ios-sdk-documentation/)
+[**Refer here for v1 Documentation**](https://appmediation.com/unity-sdk-documentation/)
 
 [**Back to Home**](https://github.com/appmediation/Documentation/wiki)
