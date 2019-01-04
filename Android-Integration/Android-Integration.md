@@ -19,10 +19,10 @@ For feedback or bug reports, reach us by sending an e-mail to <support@appmediat
 | AppLovin | 8.0.0 | ≥ 2.0.0 |
 | Baidu | 1.1.1.8 | ≥ 2.0.0 |
 | Chartboost | 7.3.0 | ≥ 2.0.0 |
-| Facebook | 4.28.2 | ≥ 2.0.0 |
+| Facebook | 5.1.0 | ≥ 2.0.0 |
 | InMobi | 7.2.1 | ≥ 2.0.0 |
 | Unity Ads | 2.2.1 | ≥ 2.0.0 |
-| Tapjoy | 11.12.2 | ≥ 2.0.0 |
+| Tapjoy | 12.2.0 | ≥ 2.0.0 |
 | Vungle | 6.3.12 | ≥ 2.0.0 |
 | Mobvista | 9.0.3 | ≥ 2.0.0 |
 | MyTarget | 5.1.2 | ≥ 2.0.0 |
