@@ -1,5 +1,5 @@
 
-> Please refer to InterstitialSampleScript.cs in our Unity plugin for complete implementation.
+> Please refer to **InterstitialSampleScript.cs** in our Unity plugin for complete implementation.
 
 ## 1. Get the interstitial instance
 You should keep a reference to interstitial instance by calling;
