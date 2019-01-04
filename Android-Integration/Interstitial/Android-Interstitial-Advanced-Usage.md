@@ -5,7 +5,7 @@ If you are looking for a usage that gives you more control about the performance
 ### 1. Load the interstitial
 Load the ad by calling:
 
-    AMInterstitial.load(Activity);
+    AMInterstitial.load(activity);
 
 ### 2. Check if interstitial is loaded
 You can check the ad availability by calling:
@@ -19,4 +19,4 @@ You can check the ad availability by calling:
 ### 3. Display the interstitial
 You can display the interstitial by calling:
 
-    AMInterstitial.show(Activity);
+    AMInterstitial.show(activity);
