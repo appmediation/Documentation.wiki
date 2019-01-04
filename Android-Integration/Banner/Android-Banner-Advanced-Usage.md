@@ -9,17 +9,17 @@ If default Top and Bottom positions are not fitting the view hierarchy of your a
 
     AMBanner.loadInView(activity, AMBannerSize.STANDARD, R.id.container);
 
-### 3. Show banner
+### 2. Show banner
 
     AMBanner.show(activity);
 
-### 2. Auto-refresh
+### 3. Auto-refresh
 
 By default, banners are refreshing every 20 seconds. But if you would like to disable auto-refresh, you can turn it off by using:
 
     AMBanner.setAutoRefresh(false);
 
-### 3. Banner size
+### 4. Banner size
 
 Appmediation banners support three banner sizes:
 
