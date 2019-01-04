@@ -4,18 +4,18 @@
 </p>
 
 * **Project Setup**
-    * [**Add the SDK**](https://github.com/appmediation/Documentation/wiki/iOS-Project-Setup)
-    * [**Prepare Your Application**](https://github.com/appmediation/Documentation/wiki/iOS-Project-Setup#2-prepare-your-app)
-    * [**Advanced Setup**](https://github.com/appmediation/Documentation/wiki/iOS-Advanced-Setup)
+    * [**Add the Plugin**]()
+    * [**Prepare Your Application**]()
+    * [**Advanced Setup**]()
 
-* **SDK Setup**
-    * [**Initialization**](https://github.com/appmediation/Documentation/wiki/iOS-SDK-Setup#initialization)
-    * [**Auto Loading**](https://github.com/appmediation/Documentation/wiki/iOS-SDK-Setup#auto-loading)
-    * [**GDPR**](https://github.com/appmediation/Documentation/wiki/iOS-SDK-Setup#gdpr)
-    * [**Integration Checker**](https://github.com/appmediation/Documentation/wiki/iOS-SDK-Setup#integration-checker)
-    * [**Test Mode**](https://github.com/appmediation/Documentation/wiki/iOS-SDK-Setup#test-mode)
-    * [**Debugging**](https://github.com/appmediation/Documentation/wiki/iOS-SDK-Setup#debugging)
-    * [**User Identifier**](https://github.com/appmediation/Documentation/wiki/iOS-SDK-Setup#user-identifier)
+* **Plugin Setup**
+    * [**Initialization**](https://github.com/appmediation/Documentation/wiki/Unity-Plugin-Setup#initialization)
+    * [**Auto Loading**](https://github.com/appmediation/Documentation/wiki/Unity-Plugin-Setup#auto-loading)
+    * [**GDPR**](https://github.com/appmediation/Documentation/wiki/Unity-Plugin-Setup#gdpr)
+    * [**Integration Checker**](https://github.com/appmediation/Documentation/wiki/Unity-Plugin-Setup#integration-checker)
+    * [**Test Mode**](https://github.com/appmediation/Documentation/wiki/Unity-Plugin-Setup#test-mode)
+    * [**Debugging**](https://github.com/appmediation/Documentation/wiki/Unity-Plugin-Setup#debugging)
+    * [**User Identifier**](https://github.com/appmediation/Documentation/wiki/Unity-Plugin-Setup#user-identifier)
 
 * **Interstitial**
     * [**Usage**](https://github.com/appmediation/Documentation/wiki/Unity-Interstitial-Usage)
