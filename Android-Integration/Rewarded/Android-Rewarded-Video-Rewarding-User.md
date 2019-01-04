@@ -1,7 +1,8 @@
 ### Client Side (SDK Callback)
 When the video is completed, you will be notified by callback below to reward the user:
 
-    @Override void onCompleted(String currency, String amount) {
+    @Override 
+    public void onCompleted(String currency, String amount) {
         // Reward the user here
     }
 
