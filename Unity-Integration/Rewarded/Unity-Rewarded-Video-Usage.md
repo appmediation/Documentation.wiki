@@ -6,7 +6,7 @@ You should keep a reference to rewarded video instance by calling:
 
     private AMRewarded rewarded = AMRewarded.Instance;
 
-## 2. Load the rewarded
+## 2. Load the rewarded video
 Load the rewarded video by calling:
 
     rewarded.LoadAd();

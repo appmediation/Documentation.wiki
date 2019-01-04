@@ -4,7 +4,7 @@
 ## 1. Create a banner instance
 You can create a banner instance by calling:
 
-  private AMBanner banner = new AMBanner(AMBanner.Position.BOTTOM);
+    private AMBanner banner = new AMBanner(AMBanner.Position.BOTTOM);
 
 ## 2. Load the banner
 Load the banner by calling:
