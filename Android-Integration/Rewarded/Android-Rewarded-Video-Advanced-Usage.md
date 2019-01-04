@@ -5,7 +5,7 @@ If you are looking for a usage that gives you more control about the performance
 ### 1. Load the rewarded video
 Load the ad by calling:
 
-    AMRewardedVideo.load(Activity);
+    AMRewardedVideo.load(activity);
 
 ### 2. Check if rewarded video is loaded
 You can check the ad availability by calling:
@@ -19,4 +19,4 @@ You can check the ad availability by calling:
 ### 3. Display the rewarded video
 You can display the rewarded video by calling:
 
-    AMRewardedVideo.show(Activity);
+    AMRewardedVideo.show(activity);
