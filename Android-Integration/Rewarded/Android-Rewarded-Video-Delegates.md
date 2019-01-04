@@ -17,6 +17,7 @@ If you want to get feedback on the status of the rewarded video ads, you can set
         @Override
         public void onFailed(AMError error) {
             Log.d("Rewarded ad", "onFailed: " + error.name());
+        }
 
         @Override
         public void onShowed() {
