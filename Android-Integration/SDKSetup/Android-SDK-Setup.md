@@ -42,7 +42,7 @@ If you want to disable this functionality and use the manual collection, please 
 Each time when you are required to collect end-user data consent, you can call the consent window. You can display Appmediation consent window any time you would like. You can also check if the Appmediation SDK has a response saved from the user by wasConsentSet(). You can find an example snippet below:
 
     if (!AMSDK.wasConsentSet(activity)) {
-        AMSDK.showGDPRNotice(activity, new GdprDialogListener() {
+        AMSDK.showGdprNotice(activity, new GdprDialogListener() {
             @Override
             public void onOptionSelected(boolean gdprConsent) {
                 // User has selected an option to agree or to disagree
@@ -57,7 +57,7 @@ Each time when you are required to collect end-user data consent, you can call t
  
 > **N.B:** You can also use this method without setting any listeners (**example:** `AMSDK.showGdprNotice(activity, null)`)
 
-> **N.B:** You don't have to manually set GDPR value for Appmediation when using `AMSDK.showGDPRNotice` method, it will be set automatically.
+> **N.B:** You don't have to manually set GDPR value for Appmediation when using `AMSDK.showGdprNotice` method, it will be set automatically.
 
 #### Consent Function
 
