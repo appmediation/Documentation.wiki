@@ -1,6 +1,6 @@
 iOS Integration Documentation is divided into meaningful pieces to assist you in your integration process. You can use the sidebar on the right to navigate in the documentation.
 
-For feedback or bug reports, reach us by sending an e-mail to <support@appmediation.com> 
+For feedback or bug reports, reach us by sending an e-mail to <support@appmediation.com>
 
 [Download SDK V2 here](https://storage.googleapis.com/appmediation-sdk/iOS/2.0.0/Complete/Appmediation.zip)
 
@@ -25,4 +25,8 @@ For feedback or bug reports, reach us by sending an e-mail to <support@appmediat
 | Vungle | 6.3.2 | ≥ 2.0.0 |
 | Mobvista | 4.7.0 | ≥ 2.0.0 |
 | MyTarget | 4.8.6 | ≥ 2.0.0 |
+<<<<<<< Updated upstream
 | StartApp | 3.10.1 | ≥ 2.0.0 |
+=======
+| StartApp | 3.10.1 | ≥ 2.0.0 |
+>>>>>>> Stashed changes
