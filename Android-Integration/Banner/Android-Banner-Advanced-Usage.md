@@ -9,6 +9,10 @@ If default Top and Bottom positions are not fitting the view hierarchy of your a
 
     AMBanner.loadInView(activity, AMBannerSize.STANDARD, R.id.container);
 
+### 3. Show banner
+
+    AMBanner.show(activity);
+
 ### 2. Auto-refresh
 
 By default, banners are refreshing every 20 seconds. But if you would like to disable auto-refresh, you can turn it off by using:
