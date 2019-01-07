@@ -4,9 +4,9 @@
 </p>
 
 * **Project Setup**
-    * [**Add the Plugin**]()
-    * [**Prepare Your Application**]()
-    * [**Advanced Setup**]()
+    * [**Add the Plugin**](https://github.com/appmediation/Documentation/wiki/Unity-Project-Setup#-add-the-plugin)
+    * [**Prepare Your Application**](https://github.com/appmediation/Documentation/wiki/Unity-Project-Setup#prepare-your-application)
+    * [**Advanced Setup**](https://github.com/appmediation/Documentation/wiki/Unity-Project-Setup#advanced-setup)
 
 * **Plugin Setup**
     * [**Initialization**](https://github.com/appmediation/Documentation/wiki/Unity-Plugin-Setup#initialization)
