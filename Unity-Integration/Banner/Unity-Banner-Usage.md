@@ -20,3 +20,8 @@ You can hide the banner by calling:
 You can show the banner you hide before by calling:
 
     banner.Show();
+
+## 5. Destroy the banner
+You **must** destroy (or Hide) the banner when you are changing scene;
+
+    banner.Destroy();
