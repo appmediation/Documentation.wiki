@@ -38,3 +38,5 @@ After setting the delegates, add the delegates methods as shown in example below
     {
       this.statusLabel.text = "Interstitial closed.";
     }
+
+>**ANDROID ONLY:** Delegate/Callbacks are not returned on Unity Thread.

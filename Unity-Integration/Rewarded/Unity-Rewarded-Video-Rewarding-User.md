@@ -14,3 +14,5 @@ After setting the delegates, add the delegates methods as shown in example below
     {
       this.statusLabel.text = "Rewarded completed. " +  args.Amount + " " + args.Currency + " received";
     }
+
+>**ANDROID ONLY:** Delegate/Callbacks are not returned on Unity Thread.
