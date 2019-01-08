@@ -1,6 +1,6 @@
 ## 1. Add the Appmediation SDK to your project
 
-Appmediation supports both CocoaPods and manual download to integrate iOS SDK. 
+Appmediation supports both CocoaPods and manual download to integrate iOS SDK.
 
 If you are interested in advanced configurations, please refer to [Advanced Setup.](https://github.com/appmediation/Documentation/wiki/iOS-Advanced-Setup)
 
@@ -27,3 +27,43 @@ Setup the following keys in your app's info.plist. This will allow your applicat
         <key>NSAllowsArbitraryLoads</key>
         <true/>
     </dict>
+
+### Dependencies
+
+Appmediation SDK is built modularity and compatibility in mind. That is why we support the usage of module maps. If you have module maps enabled in your Xcode project, dependencies will be dealt automatically, you don't need to add anything!
+
+But if you are not using module maps, you must link your application with required libraries below;
+
+  - AdSupport
+  - AudioToolbox
+  - AVFoundation
+  - CoreData
+  - CoreGraphics
+  - CFNetwork
+  - CoreImage
+  - VideoToolbox
+  - StoreKit
+  - WebKit
+  - CoreMotion
+  - CoreLocation
+  - CoreTelephony
+  - CoreMedia
+  - Foundation
+  - ImageIO
+  - MapKit
+  - MediaPlayer
+  - MobileCoreServices
+  - PassKit
+  - QuartzCore
+  - Security
+  - SystemConfiguration
+  - UIKit
+  - EventKit
+  - WatchConnectivity
+  - GLKit
+  - JavaScriptCore
+  - SafariServices
+  - libc++.tbd
+  - libsqlite3.0.tbd
+  - libxml2.tbd
+  - libz.tbd
