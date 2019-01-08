@@ -1,5 +1,5 @@
 # Add the Plugin
-Download our Unity plugin from here. After downloading, open your Unity project import our plugin into your project by following this path;
+Download our Unity plugin from [here](https://storage.googleapis.com/appmediation-sdk/Unity/appmediation.unitypackage). After downloading, open your Unity project import our plugin into your project by following this path;
 **Assets > Import Package > Custom Package** and find **Appmediation.unitypackage**.
 
 You can check the **Samples** folder for example implementations.
