@@ -1,1 +1,10 @@
-TBA
+Unity Integration Documentation is divided into meaningful pieces to assist you in your integration process. You can use the sidebar on the right to navigate in the documentation.
+
+For feedback or bug reports, reach us by sending an e-mail to <support@appmediation.com>
+
+[Download the Appmediation Unity Package here]()
+
+### Changelog
+
+* **2.0.0** [_07/01/19_]
+    - Initial release.

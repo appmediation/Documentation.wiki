@@ -16,9 +16,11 @@ Appmediation Unity Plugin currently supports banners, interstitials and rewarded
     - AMSDK.AdType.Interstitial
     - AMSDK.AdType.Rewarded
 
-If you want Appmediation Unity Plugin to handle ad requests and loadings for you, you need to set ad types to auto load. You can do it by calling method below:
+If you want Appmediation Unity Plugin to handle ad requests and loadings for you, you need to set ad types to auto load. You can do it by calling methods below:
 
-    AMSDK.AutoLoad(AMSDK.AdType.Interstitial | AMSDK.AdType.Rewarded);
+    AMSDK.AutoLoad(AMSDK.AdType.Interstitial);
+    AMSDK.AutoLoad(AMSDK.AdType.Rewarded);
+    ...
 
 # GDPR
 

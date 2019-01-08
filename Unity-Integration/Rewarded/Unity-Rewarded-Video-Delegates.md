@@ -39,4 +39,4 @@ After setting the delegates, add the delegates methods as shown in example below
       this.statusLabel.text = "Rewarded closed.";
     }
 
->**ANDROID ONLY:** Delegate/Callbacks are not returned on Unity Thread.
+>**ANDROID ONLY:** Callbacks are not returned on Unity thread, so if you need to interact with API functions that requires Unity thread to work, you will need to handle it different, otherwise your app might fail to call that API functions. You can check example implementation in our **RewardedSampleScript.cs**. Please check the **UnityThread** class in our plugin for more details.
