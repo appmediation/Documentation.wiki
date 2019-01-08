@@ -30,7 +30,7 @@ Setup the following keys in your app's info.plist. This will allow your applicat
 
 ### Dependencies
 
-Appmediation SDK is built modularity and compatibility in mind. That is why we support the usage of module maps. If you have module maps enabled in your Xcode project, dependencies will be dealt automatically, you don't need to add anything!
+Appmediation SDK is built with modularity and compatibility in mind. That is why we support the usage of module maps. If you have module maps enabled in your Xcode project, dependencies will be dealt automatically, you don't need to add anything!
 
 But if you are not using module maps, you must link your application with required libraries below;
 
