@@ -99,7 +99,8 @@ To build your Android build with Gradle in Unity:
 Update your manifest file located in `Assets/Plugins/Android/AndroidManifest.xml`. If you don’t have this manifest file you would have to create it. You can find default `AndroidManifest.xml` in Unity installation location. But you would also have to manually apply project settings of your app: package name, permissions, configuration options and other information. For more information about the Android Manifest file, refer to the Android Developer documentation on [Android Manifest](https://developer.android.com/guide/topics/manifest/manifest-intro).
 
 **If you already had AndroidManifest.xml in Assets/Plugins/Android/ and it already had ‘android:name’ parameter in your <application> tag, then you would have to refer to Android documentation to find the solution on how to initialize Multidex in your project.**
-If you just created a new manifest file or your manifest file `<application>` tag didn’t have any `android:name parameter` you just add this parameter like this:
+
+If you just created a new manifest file or your manifest file `<application>` tag didn’t have any `android:name` parameter you just add this parameter like this:
 
     <?xml version="1.0" encoding="utf-8"?>
     <manifest xmlns:android="http://schemas.android.com/apk/res/android"
