@@ -74,4 +74,4 @@ Most of manifest settings will be added automatically by the Gradle [manifest me
         </application>
     </manifest>
 
-**P>S:** If you are not using Gradle build system then please replace the `${applicationId}` with your application package name.
+**P.S:** If you are not using Gradle build system then please replace the `${applicationId}` with your application package name.
