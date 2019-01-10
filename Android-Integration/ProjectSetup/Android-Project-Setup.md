@@ -4,7 +4,13 @@
  1. You can download our SDK with all required libraries [here.](https://storage.googleapis.com/appmediation-sdk/Android/appmediation-android-2.zip)
  2. Unzip the archive to your app library folder (**example:** *my_project\app\libs*)
  3. Add all unzipped libraries in your app Gradle file (**how to do that:** [read more](https://appmediation.com/how-to-add-local-libraries-to-gradle/))
+ 4. Add play-services-ad, appcompat-v7 and recyclerview libraries to your project:
 
+    dependencies {
+        compile 'com.android.support:appcompat-v7:26.1.0'
+        compile 'com.android.support:recyclerview-v7:26.1.0'
+        compile 'com.google.android.gms:play-services-ads:15.0.1'
+    }
 
 ## 2. Enable Multidex
 
