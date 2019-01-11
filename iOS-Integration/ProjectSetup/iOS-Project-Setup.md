@@ -8,7 +8,7 @@ If you are interested in advanced configurations, please refer to [Advanced Setu
 
 To integrate with Cocoapods, please add the line below to your podfile and run **pod install**. New to Cocoapods? [learn more here.](https://guides.cocoapods.org/using/using-cocoapods)
 
-pod 'Appmediation'
+    pod 'Appmediation'
 
 If you want to customize adapters, please head over to [**Advanced Setup.**](https://github.com/appmediation/Documentation/wiki/iOS-Advanced-Setup)
 
