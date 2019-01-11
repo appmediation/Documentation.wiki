@@ -6,11 +6,15 @@ If you are interested in advanced configurations, please refer to [Advanced Setu
 
 ### CocoaPods (Preferred)
 
-Will be available soon!
+To integrate with Cocoapods, please add the line below to your podfile and run **pod install**. New to Cocoapods? [learn more here.](https://guides.cocoapods.org/using/using-cocoapods)
+
+pod 'Appmediation'
+
+If you want to customize adapters, please head over to [**Advanced Setup.**](https://github.com/appmediation/Documentation/wiki/iOS-Advanced-Setup)
 
 ### Manual Download
 
-You can download the SDK and adapters [here.](https://storage.googleapis.com/appmediation-sdk/iOS/2.0.0/Complete/Appmediation.zip) After downloading, unzip the `Appmediation.zip` and drag-drop the folder into your project. Make sure you have **`Copy items if needed`** selected.
+You can download the SDK and adapters [here.](https://storage.googleapis.com/appmediation-sdk/iOS/2.0.0/Appmediation.zip) After downloading, unzip the `Appmediation.zip` and drag-drop the folder into your project. Make sure you have **`Copy items if needed`** selected.
 
 ## 2. Prepare Your Application
 
