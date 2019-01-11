@@ -6,7 +6,9 @@ To integrate with Cocoapods, please add the line below to your podfile and run *
 
     pod 'Appmediation'
     
-Be aware that the line above will integrate all partners. But if you want to customize your integration, let's say, you only want to use AdMob and AdColony adapters, you can customize your **Podfile**as shown below;
+Be aware that the line above will integrate all partners. 
+
+But if you want to customize your integration, let's say, you only want to use AdMob and AdColony adapters, you can customize your **Podfile** as shown below;
 
     pod 'Appmediation/AdMobAdapter'
     pod 'Appmediation/AdColonyAdapter'
