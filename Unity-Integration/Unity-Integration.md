@@ -6,5 +6,8 @@ For feedback or bug reports, reach us by sending an e-mail to <support@appmediat
 
 ### Changelog
 
+* **2.0.1** [_16/01/19_]
+    - Android version updated with 2.0.1
+
 * **2.0.0** [_07/01/19_]
     - Initial release.
