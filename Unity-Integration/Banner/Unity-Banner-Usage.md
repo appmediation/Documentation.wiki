@@ -26,3 +26,5 @@ You can show the banner you hide before by calling:
 You **must** destroy (or Hide) the banner when you are changing scene;
 
     banner.Destroy();
+
+> Destroyed banner cannot be loaded again, you must initialize it first.
