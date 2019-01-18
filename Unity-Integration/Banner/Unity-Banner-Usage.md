@@ -9,7 +9,7 @@ You can create a banner instance by calling:
 ## 2. Load the banner
 Load the banner by calling:
 
-    banner.LoadAd();
+    banner.LoadAd(); // This will also show the banner, Show() method below is for hidden banners
 
 ## 3. Hide the banner
 You can hide the banner by calling:
