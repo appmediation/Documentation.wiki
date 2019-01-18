@@ -7,10 +7,15 @@ For feedback or bug reports, reach us by sending an e-mail to <support@appmediat
 
 ### Changelog
 
+* **2.0.2** [_18/01/19_]
+    - Fixed SDK not reporting an error when there is no internet connection.
+    - Made better internal error handling
+    - Improved SDK error logs
+
 * **2.0.1** [_16/01/19_]
     - Fixed crash for old play services library version
     - Fixed support for displaying a banner at custom positions in Fragments
-    - Small improvement for device logs
+    - Small improvement for SDK logs
 
 * **2.0.0** [_02/10/18_]
     - Initial release.
