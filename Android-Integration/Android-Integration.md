@@ -7,6 +7,13 @@ For feedback or bug reports, reach us by sending an e-mail to <support@appmediat
 
 ### Changelog
 
+* **2.1.0** [_31/01/19_]
+    - Updated partner networks libraries
+    - Improved GDP auto consent logic
+    - Added Tapjoy header bidding
+    - Added IronSource banner ads
+    - Added Unity banner ads
+
 * **2.0.2** [_18/01/19_]
     - Fixed SDK not reporting an error when there is no internet connection.
     - Made better internal error handling
@@ -24,17 +31,17 @@ For feedback or bug reports, reach us by sending an e-mail to <support@appmediat
 
 | Ad Network Name | Version | Supported AMSDK Version |
 | - | - | - |
-| AdColony | 3.3.3 | ≥ 2.0.0 |
+| AdColony | 3.3.8 | ≥ 2.0.0 |
 | AdMob |  ≥9.8.0 | ≥ 2.0.0 |
-| AppLovin | 8.0.0 | ≥ 2.0.0 |
-| Baidu | 1.1.1.8 | ≥ 2.0.0 |
-| Chartboost | 7.3.0 | ≥ 2.0.0 |
+| AppLovin | 9.2.0 | ≥ 2.0.0 |
+| Baidu | 1.2.2 | ≥ 2.0.0 |
+| Chartboost | 7.3.1 | ≥ 2.0.0 |
 | Facebook | 5.1.0 | ≥ 2.0.0 |
-| InMobi | 7.2.1 | ≥ 2.0.0 |
-| Unity Ads | 2.2.1 | ≥ 2.0.0 |
+| InMobi | 7.2.4 | ≥ 2.0.0 |
+| Unity Ads | 3.0.0 | ≥ 2.0.0 |
 | Tapjoy | 12.2.0 | ≥ 2.0.0 |
-| Vungle | 6.3.12 | ≥ 2.0.0 |
-| Mobvista | 9.0.3 | ≥ 2.0.0 |
+| Vungle | 6.3.24 | ≥ 2.0.0 |
+| Mobvista | 9.6.0 | ≥ 2.0.0 |
 | MyTarget | 5.1.2 | ≥ 2.0.0 |
-| StartApp | 3.10.1 | ≥ 2.0.0 |
-| IronSource| 6.7.12 | ≥ 2.0.0 |
+| StartApp | 3.12.0 | ≥ 2.0.0 |
+| IronSource| 6.8.1 | ≥ 2.0.0 |
