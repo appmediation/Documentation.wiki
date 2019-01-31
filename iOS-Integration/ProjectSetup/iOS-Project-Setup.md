@@ -14,7 +14,7 @@ If you want to customize adapters, please head over to [**Advanced Setup.**](htt
 
 ### Manual Download
 
-You can download the SDK and adapters [here.](https://storage.googleapis.com/appmediation-sdk/iOS/2.0.0/Appmediation.zip) After downloading, unzip the `Appmediation.zip` and drag-drop the folder into your project. Make sure you have **`Copy items if needed`** selected.
+You can download the SDK and adapters [here.](https://storage.googleapis.com/appmediation-sdk/Appmediation.zip) After downloading, unzip the `Appmediation.zip` and drag-drop the folder into your project. Make sure you have **`Copy items if needed`** selected.
 
 ## 2. Prepare Your Application
 
