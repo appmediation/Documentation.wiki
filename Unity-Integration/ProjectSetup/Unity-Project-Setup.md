@@ -8,4 +8,4 @@ You can check the **Samples** folder for example implementations.
 If you need to use multidex, please refer the documentation [here](https://github.com/appmediation/Documentation/wiki/Unity-Android-Enable-Multidex).
 
 # Advanced Setup
-Currently under development and will be added in 2.1 release
+Currently under development and will be updated soon.
