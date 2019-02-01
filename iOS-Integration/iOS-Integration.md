@@ -6,6 +6,9 @@ For feedback or bug reports, reach us by sending an e-mail to <support@appmediat
 
 ### Changelog
 
+* **2.1.1** [_01/02/19]
+    - StartApp banner click callbacks fixed.
+    - Performance improvements.
 * **2.1.0** [_31/01/19]
     - Unity banner ads support.
     - IronSource banner ads support.
