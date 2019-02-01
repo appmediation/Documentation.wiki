@@ -8,21 +8,20 @@ For feedback or bug reports, reach us by sending an e-mail to <support@appmediat
 ### Changelog
 
 * **2.1.0** [_31/01/19_]
-    - Updated partner networks libraries
-    - Improved GDPR auto consent logic
-    - Tapjoy header bidding support
-    - IronSource banner ads support
-    - Unity banner ads support
+    - Partner networks libraries updated.
+    - GDPR auto consent logic improved.
+    - Tapjoy header bidding support.
+    - IronSource banner ads support.
+    - Unity banner ads support.
 
 * **2.0.2** [_18/01/19_]
-    - Fixed SDK not reporting an error when there is no internet connection.
-    - Made better internal error handling
-    - Improved SDK error logs
+    - No internet connection error improved.
+    - Internal error handling improved.
+    - SDK error logs improved.
 
 * **2.0.1** [_16/01/19_]
-    - Fixed crash for old play services library version
-    - Fixed support for displaying a banner at custom positions in Fragments
-    - Small improvement for SDK logs
+    - Crash for old Google Play Services library version fixed.
+    - An issue with displaying a banner at custom positions in fragments fixed.
 
 * **2.0.0** [_02/10/18_]
     - Initial release.
