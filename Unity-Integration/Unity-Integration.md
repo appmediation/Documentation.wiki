@@ -6,17 +6,17 @@ For feedback or bug reports, reach us by sending an e-mail to <support@appmediat
 
 ### Changelog
 
-* **2.0.3** [_06/02/19_]
+* **2.0.3** (06/02/19)
     - Android SDK updated with 2.1.1
     - iOS SDK updated with 2.1.2
 
-* **2.0.2** [_01/02/19_]
+* **2.0.2** (01/02/19)
     - Android SDK updated with 2.1.0
     - iOS SDK updated with 2.1.1
     - Android libraries and manifest files are moved.
 
-* **2.0.1** [_16/01/19_]
+* **2.0.1** (16/01/19)
     - Android SDK updated with 2.0.1
 
-* **2.0.0** [_07/01/19_]
+* **2.0.0** (07/01/19)
     - Initial release.
