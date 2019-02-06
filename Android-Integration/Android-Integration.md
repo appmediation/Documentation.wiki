@@ -7,6 +7,10 @@ For feedback or bug reports, reach us by sending an e-mail to <support@appmediat
 
 ### Changelog
 
+* **2.1.1** (06/02/19)
+    - Banner refresh delay removed
+    - Better error handling for banner refresh
+
 * **2.1.0** (31/01/19)
     - Partner networks libraries updated.
     - GDPR auto consent logic improved.
