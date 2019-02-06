@@ -1,9 +1,5 @@
 iOS Integration Documentation is divided into meaningful pieces to assist you in your integration process. You can use the sidebar on the right to navigate in the documentation.
 
-For feedback or bug reports, reach us by sending an e-mail to <support@appmediation.com>
-
-[Download SDK here](https://storage.googleapis.com/appmediation-sdk/Appmediation.zip)
-
 ### Changelog
 
 * **2.1.2** [_01/02/19]
@@ -38,3 +34,5 @@ For feedback or bug reports, reach us by sending an e-mail to <support@appmediat
 | MyTarget | 4.8.9 | ≥ 2.1.0 |
 | StartApp | 3.11.0 | ≥ 2.1.2 |
 | IronSource | 6.8.1 | ≥ 2.1.0 |
+
+For feedback or bug reports, reach us by sending an e-mail to <support@appmediation.com>
