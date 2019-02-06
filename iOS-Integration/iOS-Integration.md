@@ -2,18 +2,18 @@ iOS Integration Documentation is divided into meaningful pieces to assist you in
 
 ### Changelog
 
-* **2.1.2** [_01/02/19]
+* **2.1.2** (01/02/19)
     - StartApp, UnityAds SDK's are updated.
     - Improvements on logging statistics.
-* **2.1.1** [_01/02/19]
+* **2.1.1** (01/02/19)
     - StartApp banner click callbacks fixed.
     - Performance improvements.
-* **2.1.0** [_31/01/19]
+* **2.1.0** (31/01/19)
     - Unity banner ads support.
     - IronSource banner ads support.
     - Tapjoy header bidding support.
     - Performance improvements and bug fixes for banners.
-* **2.0.0** [_02/10/18_]
+* **2.0.0** (02/10/18)
     - Initial release.
 
 ### Partner SDK Versions
