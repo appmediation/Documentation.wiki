@@ -15,7 +15,6 @@ For feedback or bug reports, reach us by sending an e-mail to <support@appmediat
     - Partner networks libraries updated.
     - GDPR auto consent logic improved.
     - Tapjoy header bidding support.
-    - IronSource banner ads support.
     - Unity banner ads support.
 
 * **2.0.2** (18/01/19)
