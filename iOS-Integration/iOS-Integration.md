@@ -10,7 +10,6 @@ iOS Integration Documentation is divided into meaningful pieces to assist you in
     - Performance improvements.
 * **2.1.0** (31/01/19)
     - Unity banner ads support.
-    - IronSource banner ads support.
     - Tapjoy header bidding support.
     - Performance improvements and bug fixes for banners.
 * **2.0.0** (02/10/18)
