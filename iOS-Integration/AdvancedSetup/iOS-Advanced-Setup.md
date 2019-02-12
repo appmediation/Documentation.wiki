@@ -24,6 +24,6 @@ After [downloading](https://storage.googleapis.com/appmediation-sdk/Appmediation
 In order to optimize build sizes, we decided to make some partners optional, it is best to not include them if you  have significant traffic from countries below;
 
 #### MyTarget for Russia
-Just download the .embeddedFramework that includes partner library and it's adapter from [here](https://storage.googleapis.com/appmediation-sdk/iOS/Optional/MyTarget/APPMMyTargetAdapter.embeddedframework.zip) and drag & drop to your project.
+Just download the `.embeddedFramework` that includes partner library and its adapter from [here](https://storage.googleapis.com/appmediation-sdk/iOS/Optional/MyTarget/APPMMyTargetAdapter.embeddedframework.zip) and drag & drop to your project.
 #### Baidu for China
-Just download the .embeddedFramework that includes partner library and it's adapter from [here](https://storage.googleapis.com/appmediation-sdk/iOS/Optional/Baidu/APPMBaiduAdapter.embeddedframework.zip) and drag & drop to your project.
+Just download the `.embeddedFramework` that includes partner library and its adapter from [here](https://storage.googleapis.com/appmediation-sdk/iOS/Optional/Baidu/APPMBaiduAdapter.embeddedframework.zip) and drag & drop to your project.
