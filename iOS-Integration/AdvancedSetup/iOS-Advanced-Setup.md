@@ -21,7 +21,7 @@ After [downloading](https://storage.googleapis.com/appmediation-sdk/Appmediation
 > **N.B:** Do not delete `Appmediation.embeddedframework` since it is the core of our mediation SDK.
 
 ### 3) Optional Partners
-In order to optimize build sizes, we decided to make some partners optional, it is best to not include them if you  have significant traffic from countries below;
+In order to optimize build sizes, we decided to make some partners optional, it is best to include them if you  have significant traffic from countries below;
 
 #### MyTarget for Russia
 Just download the `.embeddedFramework` that includes partner library and its adapter from [here](https://storage.googleapis.com/appmediation-sdk/iOS/Optional/MyTarget/APPMMyTargetAdapter.embeddedframework.zip) and drag & drop to your project.
