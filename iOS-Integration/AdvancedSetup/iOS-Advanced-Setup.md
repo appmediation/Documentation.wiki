@@ -19,3 +19,11 @@ Just add adapters you would like to include in your project and Cocoapods will d
 After [downloading](https://storage.googleapis.com/appmediation-sdk/Appmediation.zip) the SDK, simply delete the partner `.embeddedframework`s you want to exclude and add the remaining to your project.
 
 > **N.B:** Do not delete `Appmediation.embeddedframework` since it is the core of our mediation SDK.
+
+### 3) Optional Partners
+In order to optimize build sizes, we decided to make some partners optional, it is best to not include them if you  have significant traffic from countries below;
+
+#### MyTarget for Russia
+Just download the .embeddedFramework that includes partner library and it's adapter from [here](https://storage.googleapis.com/appmediation-sdk/iOS/Optional/MyTarget/APPMMyTargetAdapter.embeddedframework.zip) and drag & drop to your project.
+#### Baidu for China
+Just download the .embeddedFramework that includes partner library and it's adapter from [here](https://storage.googleapis.com/appmediation-sdk/iOS/Optional/Baidu/APPMBaiduAdapter.embeddedframework.zip) and drag & drop to your project.
