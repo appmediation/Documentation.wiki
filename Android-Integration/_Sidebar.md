@@ -8,6 +8,7 @@
     * [**Add the SDK**](https://github.com/appmediation/Documentation/wiki/Android-Project-Setup)
     * [**Enable Multidex**](https://github.com/appmediation/Documentation/wiki/Android-Project-Setup#2-enable-multidex)
      * [**Setup Manifest**](https://github.com/appmediation/Documentation/wiki/Android-Project-Setup#3-setup-manifest)
+     * [**Advanced Setup**](https://github.com/appmediation/Documentation/wiki/Advanced-Setup)
     
 * **SDK Setup**
     * [**Initialization**](https://github.com/appmediation/Documentation/wiki/Android-SDK-Setup)
