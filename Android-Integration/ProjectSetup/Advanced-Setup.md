@@ -1,4 +1,4 @@
-### Optional Partners
+### 1) Optional Partners
 In order to optimize build sizes, we decided to make some partners optional, it is best to not include them unless you have significant traffic from countries below;
 
 #### MyTarget for Russia
