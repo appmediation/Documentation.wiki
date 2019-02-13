@@ -55,17 +55,6 @@ Most of manifest settings will be added automatically by the Gradle [manifest me
            <action android:name="android.intent.action.BOOT_COMPLETED" />
         </intent-filter>
      </receiver>  
-     
-     <!-- BAIDU -->  
-     <meta-data
-        android:name="app_license"
-        android:value="your_baidu_license" />
-
-     <provider
-        android:name="com.duapps.ad.stats.DuAdCacheProvider"
-        android:authorities="${applicationId}.DuAdCacheProvider"
-        android:exported="false"
-        android:enabled="@bool/isLessThenApi28" />
      <!-- Appmediation -->  
      
      </application>  
