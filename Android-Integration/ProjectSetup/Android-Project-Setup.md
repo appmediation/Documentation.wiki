@@ -59,7 +59,6 @@ Most of manifest settings will be added automatically by the Gradle [manifest me
      
      </application>  
     </manifest>
-**P.S:** To get your Baidu license key please contact your Appmediation manager or write to [support@appmediation.com](mailto:support@appmediation.com)  
 **P.S:** Since not all our partners support encripted comunication we recomend to enabling cleartext in your application. To do that please add `android:usesCleartextTraffic="true"` to you application in your manifest file.  
 **P.S:** If you are using AdMob version 17.0.0 or higher then you are required to specify a `<meta-data>` tag with key `com.google.android.gms.ads.APPLICATION_ID` in your `AndroidManifest.xml`. Example:
 
