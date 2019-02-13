@@ -15,7 +15,7 @@ In order to optimize build sizes, we decided to make some partners optional, it 
             android:enabled="@bool/isLessThenApi28" />
         <meta-data
             android:name="app_license"
-            android:value="a660ac18fea29578be2268b3e424cead" />
+            android:value="YOUR_BAIDU_LICENSE" />
         <receiver android:name="com.duapps.ad.base.PackageAddReceiver" >
             <intent-filter>
                 <action android:name="android.intent.action.PACKAGE_ADDED" />
