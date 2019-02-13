@@ -23,4 +23,4 @@ In order to optimize build sizes, we decided to make some partners optional, it 
             </intent-filter>
         </receiver>
 
-* To get your Baidu license key please contact your Appmediation manager or write to [support@appmediation.com](mailto:support@appmediation.com)  
+* Replace YOUR_BAIDU_LICENSE with Baidu license key that you can receive from your Appmediation manager or write to [support@appmediation.com](mailto:support@appmediation.com)  
