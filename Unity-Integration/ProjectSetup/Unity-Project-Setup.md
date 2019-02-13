@@ -4,6 +4,8 @@ Download our Unity plugin from [here](https://storage.googleapis.com/appmediatio
 
 You can check the **Samples** folder for example implementations.
 
+>IMPORTANT: After removing/updating native plugins, you must restart Unity. Once native plugin is loaded, it's never unloaded. This is needed for Unity to re-index native plugins. Otherwise you might end up using outdated/old builds of plugins. Check this [StackOverflow](https://stackoverflow.com/a/54018091/5201589) answer for details.
+
 # Prepare Your Application
 If you need to use multidex, please refer the documentation [here](https://github.com/appmediation/Documentation/wiki/Unity-Android-Enable-Multidex).
 
