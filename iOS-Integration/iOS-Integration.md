@@ -2,7 +2,10 @@ iOS Integration Documentation is divided into meaningful pieces to assist you in
 
 ### Changelog
 
-* **2.1.2** (01/02/19)
+* **2.2.0** (08/03/19)
+    - Pubnative programmatic banner support.
+    - Performance improvements.
+* **2.1.2** (06/02/19)
     - StartApp, UnityAds SDK's are updated.
     - Improvements on logging statistics.
 * **2.1.1** (01/02/19)
