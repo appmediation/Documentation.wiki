@@ -73,3 +73,26 @@ Most of manifest settings will be added automatically by the Gradle [manifest me
     </manifest>
 
 **P.S:** If you are not using Gradle build system then please replace the `${applicationId}` with your application package name.
+
+## 4. Network Configurations
+By the release of Android API 28 (9.0 - Pie), Google started blocking non-HTTPS traffic by default. Even though Appmediation SDK uses only HTTPS traffic, some of our partner libraries still use HTTP traffic. 
+
+Please add the line below to your *AndroidManifest.xml* to ensure that ads are being served correctly:
+    
+    <manifest>
+        <application>
+        ...
+        android:networkSecurityConfig="@xml/network_security_config"
+        ...
+        </application>
+    </manifest>
+
+And in your network_security_config.xml, add the configuration to allow HTTP traffic:
+    
+    <network-security-config>
+        <base-config cleartextTrafficPermitted="true">
+            <trust-anchors>
+                <certificates src="system"/>
+            </trust-anchors>
+        </base-config>
+    </network-security-config>
